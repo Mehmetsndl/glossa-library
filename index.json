@@ -1,5 +1,20 @@
 {
  "format": 1,
- "updated": "2026-12-20 10:47",
- "packs": []
+ "updated": "2026-12-20 11:57",
+ "packs": [
+  {
+   "id": "85f915ebb8",
+   "game": "LOCKDOWN Protocol",
+   "appid": "2780980",
+   "engine": "unreal",
+   "author": "anonim",
+   "notes": "",
+   "created": "2026-12-20",
+   "model": "gemini-3.5-flash-lite",
+   "reviewed": 0,
+   "entries": 31248,
+   "path": "packs/lockdown-protocol/85f915ebb8.glossa",
+   "size": 840347
+  }
+ ]
 }
