@@ -2,6 +2,8 @@
 
 # Glossa Kütüphanesi
 
+> **Programı indir:** [Glossa son sürüm](https://github.com/Mehmetsndl/glossa/releases/latest) · Geliştirici: Mehmet ([Instagram @mehmet__sndl](https://instagram.com/mehmet__sndl) · lidnesdev@gmail.com)
+
 Glossa kullanıcılarının paylaştığı Türkçe çeviri paketleri.
 
 - Paketlerde oyunların **orijinal metni yoktur**. Her satırda yalnızca orijinal metnin parmak izi (SHA-1'in ilk 16 karakteri) ve Türkçe çevirisi bulunur. Paketi kullanan kişinin programı kendi oyunundaki metinle eşleştirme yapar.
