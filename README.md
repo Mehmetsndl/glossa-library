@@ -26,3 +26,6 @@ Glossa kullanıcılarının paylaştığı Türkçe çeviri paketleri.
 `marka/` klasöründe depo için hazır görseller var:
 - `glossa_avatar.png`: GitHub profil resmi olarak kullanılabilir.
 - `glossa_kapak.png`: Depo ayarlarındaki **Social preview** görseli.
+
+## Hesapsız gönderim
+Glossa'daki **Yayınla** düğmesi paketleri `sunucu/` klasöründeki küçük Cloudflare sunucusu üzerinden gönderir; gönderenlerin GitHub hesabı gerekmez. Kurulum: [sunucu/README.md](sunucu/README.md).
