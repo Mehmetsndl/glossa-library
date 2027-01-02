@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-02 08:46",
+ "updated": "2027-01-02 08:47",
  "packs": [
   {
    "id": "3b2de67de6",
@@ -15,6 +15,20 @@
    "entries": 188,
    "path": "packs/oxygennotincluded/3b2de67de6.glossa",
    "size": 5455
+  },
+  {
+   "id": "f9d44307b7",
+   "game": "BeamNG_drive",
+   "appid": "284160",
+   "engine": "bilinmiyor",
+   "author": "Müdürüno",
+   "notes": "",
+   "created": "2027-01-01",
+   "model": "gemini-3.5-flash-lite",
+   "reviewed": 0,
+   "entries": 14894,
+   "path": "packs/beamng-drive/f9d44307b7.glossa",
+   "size": 306331
   },
   {
    "id": "85f915ebb8",
